@@ -1,1 +1,240 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"/><link rel="icon" href="/Mohammed-Ashraf/favicon.ico"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="theme-color" content="#000000"/><meta name="description" content="My personal portfolio website."/><link rel="apple-touch-icon" href="/Mohammed-Ashraf/logo192.png"/><link rel="manifest" href="/Mohammed-Ashraf/manifest.json"/><title>Yuji Sato</title><script defer="defer" src="/Mohammed-Ashraf/static/js/main.74ebdbb3.js"></script><link href="/Mohammed-Ashraf/static/css/main.c5e35b7d.css" rel="stylesheet"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id="root"></div></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohammed Ashraf - .NET backend developer</title>
+<meta name="description" content="Mohammed Ashraf, .NET backend developer in training in Cairo, Egypt. C#, ASP.NET Core, Entity Framework Core and SQL Server.">
+<style>
+  :root {
+    --ink: #14161a;
+    --muted: #5a6270;
+    --line: #e4e2dd;
+    --bg: #fbfaf7;
+    --card: #ffffff;
+    --accent: #512bd4;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 72px 24px 64px;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 40px;
+  }
+  .avatar {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex: none;
+    border: 1px solid var(--line);
+    background: #eee;
+  }
+  h1 {
+    margin: 0;
+    font-size: 34px;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    font-weight: 650;
+  }
+  .role {
+    margin: 6px 0 0;
+    color: var(--muted);
+    font-size: 16px;
+  }
+  .role .sep { margin: 0 6px; }
+  .lead {
+    margin: 0 0 32px;
+    font-size: 19px;
+    line-height: 1.6;
+    max-width: 42em;
+  }
+  .skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 0 56px;
+    padding: 0;
+    list-style: none;
+  }
+  .skills li {
+    border: 1px solid var(--line);
+    background: var(--card);
+    border-radius: 999px;
+    padding: 5px 14px;
+    font-size: 14.5px;
+    color: #2c313a;
+    white-space: nowrap;
+  }
+  h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--muted);
+    font-weight: 600;
+    margin: 0 0 18px;
+  }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .card a {
+    display: block;
+    height: 100%;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 22px 22px 20px;
+    text-decoration: none;
+    color: inherit;
+    transition: border-color .15s ease, transform .15s ease, box-shadow .15s ease;
+  }
+  .card a:hover,
+  .card a:focus-visible {
+    border-color: #c9c5bd;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(20, 22, 26, .06);
+  }
+  .card h3 {
+    margin: 0 0 8px;
+    font-size: 17.5px;
+    font-weight: 620;
+    letter-spacing: -0.01em;
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+  }
+  .card h3 .arrow {
+    margin-left: auto;
+    color: #a7a0bd;
+    font-size: 17px;
+    font-weight: 400;
+    transition: color .15s ease, transform .15s ease;
+  }
+  .card a:hover .arrow,
+  .card a:focus-visible .arrow {
+    color: var(--accent);
+    transform: translateX(3px);
+  }
+  .card p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 15.5px;
+    line-height: 1.55;
+  }
+  .also {
+    margin: 22px 0 0;
+    font-size: 15.5px;
+    color: var(--muted);
+  }
+  a { color: var(--accent); }
+  .also a { text-decoration: none; border-bottom: 1px solid rgba(81, 43, 212, .28); }
+  .also a:hover { border-bottom-color: var(--accent); }
+  footer {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .github {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .github svg { flex: none; }
+  .github:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .note { color: var(--muted); font-size: 14.5px; }
+  @media (max-width: 560px) {
+    .wrap { padding: 44px 20px 44px; }
+    header { gap: 16px; margin-bottom: 28px; }
+    .avatar { width: 68px; height: 68px; }
+    h1 { font-size: 26px; }
+    .role { font-size: 15px; }
+    .role .sep { display: none; }
+    .role .city { display: block; }
+    .lead { font-size: 17px; margin-bottom: 26px; }
+    .skills { margin-bottom: 40px; gap: 7px; }
+    .skills li { font-size: 13.5px; padding: 4px 12px; }
+    .cards { grid-template-columns: 1fr; gap: 12px; }
+    footer { margin-top: 40px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <img class="avatar" src="avatar.jpg" width="96" height="96" alt="Mohammed Ashraf">
+    <div>
+      <h1>Mohammed Ashraf</h1>
+      <p class="role">.NET backend developer in training<span class="sep">&middot;</span><span class="city">Cairo, Egypt</span></p>
+    </div>
+  </header>
+
+  <p class="lead">I build small things end to end: a bookstore database, then a console app, then the EF Core data layer, then a REST API with JWT authentication on top of it.</p>
+
+  <ul class="skills">
+    <li>C#</li>
+    <li>ASP.NET Core</li>
+    <li>Entity Framework Core</li>
+    <li>SQL Server</li>
+  </ul>
+
+  <h2>Projects</h2>
+  <ul class="cards">
+    <li class="card">
+      <a href="https://github.com/mohammedninga2-cpu/BookStore-WebAPI-Task-4">
+        <h3>BookStore API <span class="arrow" aria-hidden="true">&rarr;</span></h3>
+        <p>ASP.NET Core REST API with JWT authentication and Identity: CRUD for books, authors, categories and orders, plus search, paging and Swagger.</p>
+      </a>
+    </li>
+    <li class="card">
+      <a href="https://github.com/mohammedninga2-cpu/BookStore-EFCore-Task-3">
+        <h3>BookStore EF Core <span class="arrow" aria-hidden="true">&rarr;</span></h3>
+        <p>The data layer: EF Core models mapped to SQL Server, DbContext configuration, migrations and seed data.</p>
+      </a>
+    </li>
+    <li class="card">
+      <a href="https://github.com/mohammedninga2-cpu/BookStore-SQL-Project-TASK-1">
+        <h3>BookStore SQL <span class="arrow" aria-hidden="true">&rarr;</span></h3>
+        <p>The SQL Server database the rest was built on: schema, sample data, views, stored procedures and an ER diagram.</p>
+      </a>
+    </li>
+  </ul>
+
+  <p class="also">Separate from the bookstore: <a href="https://github.com/mohammedninga2-cpu/company-db-schema">company database design</a>, with an ER diagram, relational schema and SQL Server scripts.</p>
+
+  <footer>
+    <a class="github" href="https://github.com/mohammedninga2-cpu">
+      <svg width="20" height="20" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.4 7.4 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+      github.com/mohammedninga2-cpu
+    </a>
+    <span class="note">Cairo, Egypt</span>
+  </footer>
+
+</div>
+</body>
+</html>
